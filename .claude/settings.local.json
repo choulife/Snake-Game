@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat -ano)",
+      "Bash(cd \"C:/Users/aixchou/Documents/labs/Snake-Game\" && node server.js)"
+    ]
+  }
+}
